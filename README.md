@@ -25,24 +25,28 @@ Security analyst working on **vulnerability analysis**, **threat intelligence**,
 
 ### Languages
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
-<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C">
-<img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell">
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+</p>
 
 ### Analysis Stack
 
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite">
-<img src="https://img.shields.io/badge/Ghidra-FF0000?style=flat-square&logoColor=white" alt="Ghidra">
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark">
-<img src="https://img.shields.io/badge/nmap-004065?style=flat-square&logoColor=white" alt="nmap">
-<img src="https://img.shields.io/badge/Semgrep-0B7285?style=flat-square&logoColor=white" alt="Semgrep">
-<img src="https://img.shields.io/badge/YARA-333333?style=flat-square&logoColor=white" alt="YARA">
-<img src="https://img.shields.io/badge/Suricata-C8102E?style=flat-square&logoColor=white" alt="Suricata">
-<img src="https://img.shields.io/badge/Elastic-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic">
+<p>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite">
+  <img src="https://img.shields.io/badge/Ghidra-FF0000?style=flat-square&logoColor=white" alt="Ghidra">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark">
+  <img src="https://img.shields.io/badge/nmap-004065?style=flat-square&logoColor=white" alt="nmap">
+  <img src="https://img.shields.io/badge/Semgrep-0B7285?style=flat-square&logoColor=white" alt="Semgrep">
+  <img src="https://img.shields.io/badge/YARA-333333?style=flat-square&logoColor=white" alt="YARA">
+  <img src="https://img.shields.io/badge/Suricata-C8102E?style=flat-square&logoColor=white" alt="Suricata">
+  <img src="https://img.shields.io/badge/Elastic-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic">
+</p>
 
 ---
 
