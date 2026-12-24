@@ -69,8 +69,7 @@ def triage(findings: list[Finding]) -> list[Finding]:
     """Order work by risk: KEV listing first, then CVSS, then EPSS."""
     return sorted(
         findings,
-        key=lambda f: (f.kev_listed, f.cvss, f.epss),
-        reverse=True,
+        key=lambda f: (-int(f.kev_listed), -f.cvss, -f.epss),
     )
 ```
 
